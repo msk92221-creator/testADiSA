@@ -1,0 +1,9 @@
+C:/Work/FIleTest/FileTest_claude/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/CMakeFiles/FileTest.dir
+C:/Work/FIleTest/FileTest_claude/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+C:/Work/FIleTest/FileTest_claude/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+C:/Work/FIleTest/FileTest_claude/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/CMakeFiles/list_install_components.dir
+C:/Work/FIleTest/FileTest_claude/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/CMakeFiles/install.dir
+C:/Work/FIleTest/FileTest_claude/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/CMakeFiles/install/local.dir
+C:/Work/FIleTest/FileTest_claude/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/CMakeFiles/install/strip.dir
+C:/Work/FIleTest/FileTest_claude/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/CMakeFiles/FileTest_autogen_timestamp_deps.dir
+C:/Work/FIleTest/FileTest_claude/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/CMakeFiles/FileTest_autogen.dir
